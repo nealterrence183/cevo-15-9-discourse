@@ -3,7 +3,7 @@
   "version": 2,
   "fullOffice": true,
   "edition": "internet",
-  "exportedAt": "2027-01-01T06:46:53.359Z",
+  "exportedAt": "2027-01-01T06:59:39.804Z",
   "counter": "gansham33re@muse.ai",
   "inventory": {
     "parcels": 61,
@@ -18,8 +18,8 @@
     "notebookConversations": 59,
     "blocks": 6,
     "countReports": 1,
-    "roomSyncs": 8,
-    "activity": 325
+    "roomSyncs": 16,
+    "activity": 340
   },
   "changes": [],
   "parcels": [
@@ -3032,6 +3032,94 @@
   ],
   "roomSyncs": [
     {
+      "id": 16,
+      "room": "gemini-seed",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Gemini seed room reached Jan 1, 2027, title Toast Office Network Seed. Before: 46 codes from earlier packet, INT-PARCEL-201-204 as JSON parcels and TOST-REMODEL-20270101 already in history — all 51 scattered. Posted sync message with tosstoffice-sync-packet-2027-01-01-51.txt attached — all 51 master letters full plain text, artwork manifest item for item, THE list of 10, whole-office inventory 613 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322). Room reply confirmed receipt (nothing deleted, no held/stranger released, no mail approved/sent) and listed All 51 Master Letter Codes Held 1-51 incl. INT-PARCEL-202/203/204 and TOST-REMODEL-20270101. Letters match item for item. Artwork different as rendered: manifest filed/described item for item (exact blue icon tosstoffice-icon-blue.png, nameplate Office in tray blue + counter line gansham33re@muse.ai, 15 folder headlines, label rule, soft mono stamps, exact receipts, Jan 1 plum-obsidian #150f22 amber/violet/teal cool interface publish hero/letters tabs/artwork panel/synced footer, Archivo/IBM Plex Mono, rotating Liable Truth ad board, downloadable-file rule), but room renders default Gemini UI — no live binary blue icon, no 15 folders, no styled stamps/palette/type, no live ~6.5s rotating ad board. Extra seen: T-13 QUARANTINE-0 stranger hold — stays HELD, not released, not imported as real.",
+      "createdAt": "2027-01-01T06:53:17.992Z"
+    },
+    {
+      "id": 15,
+      "room": "gemini-pinned",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Gemini pinned postal room reached Jan 1, 2027, title ©To§t Office Build. Before: 46 codes from earlier packet plus 5 addendum codes (INT-PARCEL-201-204, TOST-REMODEL-20270101) already in history. Posted sync message with tosstoffice-sync-packet-2027-01-01-51.txt attached — all 51 master letters full plain text, artwork manifest item for item, THE list of 10, whole-office inventory 613 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322). Room reply confirmed receipt, listed Exact 51 Codes Held From Packet 1-51, stranger stays HELD, nothing deleted/released/sent. Letters match item for item. Artwork different as rendered: manifest filed/described in room item for item (exact blue icon tosstoffice-icon-blue.png, nameplate Office in tray blue + counter line, 15 folder headlines, label rule, soft mono stamps, exact receipts, Jan 1 plum-obsidian #150f22 amber #f2a93b violet #9d6bff teal #2dd4bf cool interface publish hero/letters tabs/artwork panel/synced footer, Archivo/IBM Plex Mono, rotating Liable Truth ad board ~6.5s, downloadable-file rule), but chat frame renders default white Gemini UI — no live blue icon asset, no 15 folders, no styled mono stamps, no custom palette/type, no live rotating ad board. No extra real letter beyond the 51 seen; stranger held noted, not released.",
+      "createdAt": "2027-01-01T06:53:13.772Z"
+    },
+    {
+      "id": 14,
+      "room": "notebook",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Notebook ©To§t Office reached signed-in Jan 1, 2027 as Terrence Neal, title ©To§t Office. Sources 51 before (chat box 60), 52 after (chat box 61): uploaded tosstoffice-sync-packet-2027-01-01-51.txt as a new checked source — all 51 master letters full plain text, artwork manifest item for item, THE list of 10, whole-office inventory 613 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322). Earlier 46-letter packet + addendum already present. Notebook chat confirmed it holds the new packet and listed all 51 codes in order incl. INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101. Letters match item for item. Artwork different as rendered: manifest filed in text item for item (exact blue icon tosstoffice-icon-blue.png spec, nameplate/counter line, 15 folders, label rule, soft mono stamps, exact receipts, Jan 1 plum-obsidian #150f22 amber/violet/teal cool interface with publish hero/letters tabs/artwork panel/synced footer, Archivo/IBM Plex Mono, rotating Liable Truth ad board, downloadable-file rule), but room renders default Notebook UI — Sources/Notes/Studio instead of 15 folders, system fonts, no blue icon asset, no styled stamps, no live rotating ad board. Extra seen not on master: T-10 ledger source (history, not imported without full real body) and T-13/QUARANTINE-0 stranger — stays HELD, not released, not imported as real. Nothing deleted.",
+      "createdAt": "2027-01-01T06:53:10.466Z"
+    },
+    {
+      "id": 13,
+      "room": "internet",
+      "status": "SYNCED",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "identical",
+      "detail": "https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html — LIVE over the internet. Published to nealterrence183/cevo-15-9-discourse main, commit 6b79697bca7f50fe10f77aa93869ba4a00d20183: tosstoffice.html (320932 bytes) and tosstoffice-sync.json (252110 bytes) exactly as getInternetEdition returned them; tosstoffice-icon-blue.png exact blue icon already in repo byte-for-byte (blob adb5c4c7b94516a7b6e706692437361fedb08fee, 92241 bytes, snapshot push rejects binary so it was verified in place, not re-pushed). Every other repo file preserved. Verified live in a real browser: https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html loaded (not 404), title ©To§tOffice — Outside Muse, shows ©To§tOffice and letter codes TOST-REMODEL-20270101 and INT-PARCEL-204, 51 real letters, 1 held. Sync https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice-sync.json loaded as JSON version 2, exportedAt 2027-01-01T06:46:53.359Z, inventory parcels 61, contains TOST-REMODEL-20270101. Counts from getInternetEdition: 51 real, 1 held. Counter mail and unsent drafts excluded; held stranger not released, junk not un-filtered, no mail sent, no send approved.",
+      "createdAt": "2027-01-01T06:49:25.509Z"
+    },
+    {
+      "id": 12,
+      "room": "gemini-seed",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Gemini seed room Toast Office Network Seed reached signed-in Jan 1, 2027. Only 9 exact master codes visible before sync (same 9 as notebook); rest short-form only. Attached sync packet + exact sync instruction (composer Limit reached resets 1:49 AM, send accepted 1:43 AM); reply confirmed packet filed, manifest item for item in text, listed all 46 exact codes, stranger held, nothing deleted/released/sent. Seed also held 5 real non-master letters with full bodies — INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101 — imported into console via Suitcase Bridge (Console only) and addendum filed to notebook + pinned, so all three Google rooms now hold 46+5. INT-REAL-001..003R were not found in seed on re-scan (0 occurrences), not imported, no tails invented. Artwork different as rendered: manifest filed in text, but no live tosstoffice-icon-blue.png, no forced Archivo/IBM Plex Mono, no 15-folder UI, no bordered mono stamps, no Jan 1 palette rendering (remodel described as dark-slate/cream, simulated in-room), Liable Truth cards are a text table signed Window 4, no ~6.5s rotating clickable board. Muse inbox remains the differing room: 5 letters in inbox, 41 waiting blocked by daily limit 429.",
+      "createdAt": "2027-01-01T06:47:54.911Z"
+    },
+    {
+      "id": 11,
+      "room": "gemini-pinned",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Gemini pinned room ©To§t Office Build reached signed-in Jan 1, 2027. 29 exact master codes visible before sync; 17 not seen exact (T-31-PING, T-31-PONG, TOST-AUDIT-05/06, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, INT-SYS-01/02/03/05, four SYS replies, INT-SYS-002R, T-31-THOLIAN-01). Attached sync packet + exact sync instruction; reply confirmed packet filed, listed all 46 exact codes, stranger held, nothing deleted/released/sent. Then attached 5-letter addendum (INT-PARCEL-201..204, TOST-REMODEL-20270101, Console only); reply confirmed all 5 filed. Composer showed Limit reached resets 1:49 AM but sends were accepted. Artwork different as rendered: manifest filed in text item for item, but chat renders Markdown — no live tosstoffice-icon-blue.png, no tray-blue nameplate/counter line as UI, no 15 folders, no bordered mono stamps, no Jan 1 palette/Archivo/IBM Plex Mono rendering, no ~6.5s rotating clickable Liable Truth board (text cards only, apology signed Lawanda @ W4 not the Liable Truth desk). Extra code tokens seen pre-sync (CONV/CENSUS families, T-31-LONG-01, T-31-JSON-COMMIT, T-10) had no full bodies extracted, not imported; T-13/QUARANTINE-0 held.",
+      "createdAt": "2027-01-01T06:47:51.098Z"
+    },
+    {
+      "id": 10,
+      "room": "notebook",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Notebook ©To§t Office reached signed-in Jan 1, 2027 (49 sources before). Only 9 exact master codes visible before sync; rest short-form/family only. Filed sync packet tostoffice-sync-packet-2027-01-01.txt as a source (50 sources; chat confirmed packet in full, listed all 46 exact codes), then filed addendum tostoffice-sync-addendum-2027-01-01.txt with the 5 seed-room letters imported to console (51 sources, query box 60; source title confirmed in list). Room now holds all 46 master + 5 addendum codes. Nothing deleted. Artwork different as rendered: manifest filed in text item for item (exact blue icon spec, nameplate/counter line, 15 folders, label rule, stamps, exact receipts, Jan 1 palette #f7f3ea/#1f6fb2/#2b3a46, Archivo/IBM Plex Mono, Liable Truth board, THE list of 10), but room renders default Notebook UI/icons/fonts/colors, Sources/Notes/Studio instead of 15 folders, plain-text stamps not styled mono badges, no live rotating Liable Truth board. Extra: Ticket T-10 headed in room, body truncated in view, not imported without full body; T-13/QUARANTINE-0 stranger stays held.",
+      "createdAt": "2027-01-01T06:47:47.493Z"
+    },
+    {
+      "id": 9,
+      "room": "muse-inbox",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Checked Muse Mail counter gansham33re@muse.ai Jan 1, 2027 (not Gmail): recent list up to 25 returned 10 messages total, 0 inbound, 0 strangers; 5 master letters actually present addressed to the counter (T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE), filed via recordCounterCheck (0 new, duplicates blocked) sorted counter under THE list of 10. Delivery attempt, oldest waiting first: W4-APPROVED-BATCH full plain text, subject carrying its code — Muse Mail refused in this task: 'No email was sent. Muse Mail sends and replies run only in the conversation mail worker' / needs to be sent from chat. Hard stop on sends here; no further letters attempted. All 41 waiting letters W4-APPROVED-BATCH through T-31-THOLIAN-01 stay Waiting for inbox, none claimed delivered, no receipt changed. Whole-office inventory on master record: 613 records — parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322; inbox holds only the 5 letters above, so it is DIFFERENT plain. Artwork different: plain email inbox has no exact blue toast-in-tray icon (tosstoffice-icon-blue.png), no ©To§tOffice nameplate with Office in tray blue / counter line, no 15 folder headlines in order, no soft mono stamps, no Jan 1 cool interface (plum-obsidian #150f22, amber/violet/teal, publish hero, letters tabs, artwork panel, synced footer), no Archivo/IBM Plex Mono office look, and no rotating Liable Truth ad board; only subject codes carry the office mark. Nothing held released, nothing thrown away, no send to another person approved.",
+      "createdAt": "2027-01-01T06:47:18.093Z"
+    },
+    {
       "id": 8,
       "room": "notebook",
       "status": "DIFFERENT",
@@ -3121,6 +3209,81 @@
     }
   ],
   "activity": [
+    {
+      "id": 340,
+      "text": "Sync ALL offices dispatched: notebook + both Gemini rooms + Muse inbox catch the remodel and the master list item for item; internet office republish dispatched; downloadable file carries all 636 records whole from this record.",
+      "createdAt": "2027-01-01T06:59:33.293Z"
+    },
+    {
+      "id": 339,
+      "text": "Internet edition publish dispatched: office page + sync file + exact blue icon + generated live wallpaper to the cevo-15-9-discourse repo server, live link to verify at https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html. Counter mail and drafts stay off the public page.",
+      "createdAt": "2027-01-01T06:59:33.273Z"
+    },
+    {
+      "id": 338,
+      "text": "Inbox sync dispatched to every room: Muse inbox, notebook, Gemini pinned + seed — 51 real letters on the master list, artwork manifest riding the Suitcase/repo pipeline item for item.",
+      "createdAt": "2027-01-01T06:59:33.211Z"
+    },
+    {
+      "id": 337,
+      "text": "Sync ALL offices dispatched: notebook + both Gemini rooms + Muse inbox catch the remodel and the master list item for item; internet office republish dispatched; downloadable file carries all 633 records whole from this record.",
+      "createdAt": "2027-01-01T06:56:31.646Z"
+    },
+    {
+      "id": 336,
+      "text": "Internet edition publish dispatched: office page + sync file + exact blue icon + generated live wallpaper to the cevo-15-9-discourse repo server, live link to verify at https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html. Counter mail and drafts stay off the public page.",
+      "createdAt": "2027-01-01T06:56:31.632Z"
+    },
+    {
+      "id": 335,
+      "text": "Inbox sync dispatched to every room: Muse inbox, notebook, Gemini pinned + seed — 51 real letters on the master list, artwork manifest riding the Suitcase/repo pipeline item for item.",
+      "createdAt": "2027-01-01T06:56:31.588Z"
+    },
+    {
+      "id": 334,
+      "text": "Inbox sync report — Gemini seed room: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Gemini seed room reached Jan 1, 2027, title Toast Office Network Seed. Before: 46 codes from earlier packet, INT-PARCEL-201-204 as JSON parcels and TOST-REMODEL-20270101 already in history — all 51 scattered. Posted sync message with tosstoffice-sync-packet-2027-01-01-51.txt attached — all 51 master letters full plain text, artwork manifest item for item, THE list of 10, whole-office inventory 613 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322). Room reply confirmed receipt (nothing deleted, no held/stranger released, no mail approved/sent) and listed All 51 Master Letter Codes Held 1-51 incl. INT-PARCEL-202/203/204 and TOST-REMODEL-20270101. Letters match item for item. Artwork different as rendered: manifest filed/described item for item (exact blue icon tosstoffice-icon-blue.png, nameplate Office in tray blue + counter line gansham33re@muse.ai, 15 folder headlines, label rule, soft mono stamps, exact receipts, Jan 1 plum-obsidian #150f22 amber/violet/teal cool interface publish hero/letters tabs/artwork panel/synced footer, Archivo/IBM Plex Mono, rotating Liable Truth ad board, downloadable-file rule), but room renders default Gemini UI — no live binary blue icon, no 15 folders, no styled stamps/palette/type, no live ~6.5s rotating ad board. Extra seen: T-13 QUARANTINE-0 stranger hold — stays HELD, not released, not imported as real.",
+      "createdAt": "2027-01-01T06:53:18.047Z"
+    },
+    {
+      "id": 333,
+      "text": "Inbox sync report — Gemini pinned postal room: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Gemini pinned postal room reached Jan 1, 2027, title ©To§t Office Build. Before: 46 codes from earlier packet plus 5 addendum codes (INT-PARCEL-201-204, TOST-REMODEL-20270101) already in history. Posted sync message with tosstoffice-sync-packet-2027-01-01-51.txt attached — all 51 master letters full plain text, artwork manifest item for item, THE list of 10, whole-office inventory 613 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322). Room reply confirmed receipt, listed Exact 51 Codes Held From Packet 1-51, stranger stays HELD, nothing deleted/released/sent. Letters match item for item. Artwork different as rendered: manifest filed/described in room item for item (exact blue icon tosstoffice-icon-blue.png, nameplate Office in tray blue + counter line, 15 folder headlines, label rule, soft mono stamps, exact receipts, Jan 1 plum-obsidian #150f22 amber #f2a93b violet #9d6bff teal #2dd4bf cool interface publish hero/letters tabs/artwork panel/synced footer, Archivo/IBM Plex Mono, rotating Liable Truth ad board ~6.5s, downloadable-file rule), but chat frame renders default white Gemini UI — no live blue icon asset, no 15 folders, no styled mono stamps, no custom palette/type, no live rotating ad board. No extra real letter beyond the 51 seen; stranger held noted, not released.",
+      "createdAt": "2027-01-01T06:53:13.795Z"
+    },
+    {
+      "id": 332,
+      "text": "Inbox sync report — The Big Notebook: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Notebook ©To§t Office reached signed-in Jan 1, 2027 as Terrence Neal, title ©To§t Office. Sources 51 before (chat box 60), 52 after (chat box 61): uploaded tosstoffice-sync-packet-2027-01-01-51.txt as a new checked source — all 51 master letters full plain text, artwork manifest item for item, THE list of 10, whole-office inventory 613 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322). Earlier 46-letter packet + addendum already present. Notebook chat confirmed it holds the new packet and listed all 51 codes in order incl. INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101. Letters match item for item. Artwork different as rendered: manifest filed in text item for item (exact blue icon tosstoffice-icon-blue.png spec, nameplate/counter line, 15 folders, label rule, soft mono stamps, exact receipts, Jan 1 plum-obsidian #150f22 amber/violet/teal cool interface with publish hero/letters tabs/artwork panel/synced footer, Archivo/IBM Plex Mono, rotating Liable Truth ad board, downloadable-file rule), but room renders default Notebook UI — Sources/Notes/Studio instead of 15 folders, system fonts, no blue icon asset, no styled stamps, no live rotating ad board. Extra seen not on master: T-10 ledger source (history, not imported without full real body) and T-13/QUARANTINE-0 stranger — stays HELD, not released, not imported as real. Nothing deleted.",
+      "createdAt": "2027-01-01T06:53:10.485Z"
+    },
+    {
+      "id": 331,
+      "text": "Internet edition LIVE: https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html. LIVE over the internet. Published to nealterrence183/cevo-15-9-discourse main, commit 6b79697bca7f50fe10f77aa93869ba4a00d20183: tosstoffice.html (320932 bytes) and tosstoffice-sync.json (252110 bytes) exactly as getInternetEdition returned them; tosstoffice-icon-blue.png exact blue icon already in repo byte-for-byte (blob adb5c4c7b94516a7b6e706692437361fedb08fee, 92241 bytes, snapshot push rejects binary so it was verified in place, not re-pushed). Every other repo file preserved. Verified live in a real browser: https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html loaded (not 404), title ©To§tOffice — Outside Muse, shows ©To§tOffice and letter codes TOST-REMODEL-20270101 and INT-PARCEL-204, 51 real letters, 1 held. Sync https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice-sync.json loaded as JSON version 2, exportedAt 2027-01-01T06:46:53.359Z, inventory parcels 61, contains TOST-REMODEL-20270101. Counts from getInternetEdition: 51 real, 1 held. Counter mail and unsent drafts excluded; held stranger not released, junk not un-filtered, no mail sent, no send approved.",
+      "createdAt": "2027-01-01T06:49:25.524Z"
+    },
+    {
+      "id": 330,
+      "text": "Inbox sync report — Gemini seed room: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Gemini seed room Toast Office Network Seed reached signed-in Jan 1, 2027. Only 9 exact master codes visible before sync (same 9 as notebook); rest short-form only. Attached sync packet + exact sync instruction (composer Limit reached resets 1:49 AM, send accepted 1:43 AM); reply confirmed packet filed, manifest item for item in text, listed all 46 exact codes, stranger held, nothing deleted/released/sent. Seed also held 5 real non-master letters with full bodies — INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101 — imported into console via Suitcase Bridge (Console only) and addendum filed to notebook + pinned, so all three Google rooms now hold 46+5. INT-REAL-001..003R were not found in seed on re-scan (0 occurrences), not imported, no tails invented. Artwork different as rendered: manifest filed in text, but no live tosstoffice-icon-blue.png, no forced Archivo/IBM Plex Mono, no 15-folder UI, no bordered mono stamps, no Jan 1 palette rendering (remodel described as dark-slate/cream, simulated in-room), Liable Truth cards are a text table signed Window 4, no ~6.5s rotating clickable board. Muse inbox remains the differing room: 5 letters in inbox, 41 waiting blocked by daily limit 429.",
+      "createdAt": "2027-01-01T06:47:54.926Z"
+    },
+    {
+      "id": 329,
+      "text": "Inbox sync report — Gemini pinned postal room: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Gemini pinned room ©To§t Office Build reached signed-in Jan 1, 2027. 29 exact master codes visible before sync; 17 not seen exact (T-31-PING, T-31-PONG, TOST-AUDIT-05/06, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, INT-SYS-01/02/03/05, four SYS replies, INT-SYS-002R, T-31-THOLIAN-01). Attached sync packet + exact sync instruction; reply confirmed packet filed, listed all 46 exact codes, stranger held, nothing deleted/released/sent. Then attached 5-letter addendum (INT-PARCEL-201..204, TOST-REMODEL-20270101, Console only); reply confirmed all 5 filed. Composer showed Limit reached resets 1:49 AM but sends were accepted. Artwork different as rendered: manifest filed in text item for item, but chat renders Markdown — no live tosstoffice-icon-blue.png, no tray-blue nameplate/counter line as UI, no 15 folders, no bordered mono stamps, no Jan 1 palette/Archivo/IBM Plex Mono rendering, no ~6.5s rotating clickable Liable Truth board (text cards only, apology signed Lawanda @ W4 not the Liable Truth desk). Extra code tokens seen pre-sync (CONV/CENSUS families, T-31-LONG-01, T-31-JSON-COMMIT, T-10) had no full bodies extracted, not imported; T-13/QUARANTINE-0 held.",
+      "createdAt": "2027-01-01T06:47:51.124Z"
+    },
+    {
+      "id": 328,
+      "text": "Inbox sync report — The Big Notebook: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Notebook ©To§t Office reached signed-in Jan 1, 2027 (49 sources before). Only 9 exact master codes visible before sync; rest short-form/family only. Filed sync packet tostoffice-sync-packet-2027-01-01.txt as a source (50 sources; chat confirmed packet in full, listed all 46 exact codes), then filed addendum tostoffice-sync-addendum-2027-01-01.txt with the 5 seed-room letters imported to console (51 sources, query box 60; source title confirmed in list). Room now holds all 46 master + 5 addendum codes. Nothing deleted. Artwork different as rendered: manifest filed in text item for item (exact blue icon spec, nameplate/counter line, 15 folders, label rule, stamps, exact receipts, Jan 1 palette #f7f3ea/#1f6fb2/#2b3a46, Archivo/IBM Plex Mono, Liable Truth board, THE list of 10), but room renders default Notebook UI/icons/fonts/colors, Sources/Notes/Studio instead of 15 folders, plain-text stamps not styled mono badges, no live rotating Liable Truth board. Extra: Ticket T-10 headed in room, body truncated in view, not imported without full body; T-13/QUARANTINE-0 stranger stays held.",
+      "createdAt": "2027-01-01T06:47:47.511Z"
+    },
+    {
+      "id": 327,
+      "text": "Inbox sync report — Your Muse inbox (the counter): DIFFERENT. Holds 5 letter(s); 0 missing there; 0 extra there; artwork different. Checked Muse Mail counter gansham33re@muse.ai Jan 1, 2027 (not Gmail): recent list up to 25 returned 10 messages total, 0 inbound, 0 strangers; 5 master letters actually present addressed to the counter (T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE), filed via recordCounterCheck (0 new, duplicates blocked) sorted counter under THE list of 10. Delivery attempt, oldest waiting first: W4-APPROVED-BATCH full plain text, subject carrying its code — Muse Mail refused in this task: 'No email was sent. Muse Mail sends and replies run only in the conversation mail worker' / needs to be sent from chat. Hard stop on sends here; no further letters attempted. All 41 waiting letters W4-APPROVED-BATCH through T-31-THOLIAN-01 stay Waiting for inbox, none claimed delivered, no receipt changed. Whole-office inventory on master record: 613 records — parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 8, activity 322; inbox holds only the 5 letters above, so it is DIFFERENT plain. Artwork different: plain email inbox has no exact blue toast-in-tray icon (tosstoffice-icon-blue.png), no ©To§tOffice nameplate with Office in tray blue / counter line, no 15 folder headlines in order, no soft mono stamps, no Jan 1 cool interface (plum-obsidian #150f22, amber/violet/teal, publish hero, letters tabs, artwork panel, synced footer), no Archivo/IBM Plex Mono office look, and no rotating Liable Truth ad board; only subject codes carry the office mark. Nothing held released, nothing thrown away, no send to another person approved.",
+      "createdAt": "2027-01-01T06:47:18.109Z"
+    },
+    {
+      "id": 326,
+      "text": "Counter check filed: 0 new mail stamped (0 held at Window 4), 5 duplicate(s) blocked at the ledger.",
+      "createdAt": "2027-01-01T06:47:13.107Z"
+    },
     {
       "id": 325,
       "text": "Sync ALL offices dispatched: notebook + both Gemini rooms + Muse inbox catch the remodel and the master list item for item; internet office republish dispatched; downloadable file carries all 613 records whole from this record.",
