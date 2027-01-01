@@ -3,7 +3,7 @@
   "version": 2,
   "fullOffice": true,
   "edition": "internet",
-  "exportedAt": "2027-01-01T06:59:39.804Z",
+  "exportedAt": "2027-01-01T07:16:57.762Z",
   "counter": "gansham33re@muse.ai",
   "inventory": {
     "parcels": 61,
@@ -18,8 +18,8 @@
     "notebookConversations": 59,
     "blocks": 6,
     "countReports": 1,
-    "roomSyncs": 16,
-    "activity": 340
+    "roomSyncs": 21,
+    "activity": 352
   },
   "changes": [],
   "parcels": [
@@ -3032,6 +3032,61 @@
   ],
   "roomSyncs": [
     {
+      "id": 21,
+      "room": "gemini-seed",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Jan 1, 2027 sync, room 4 of 4. Gemini seed room Toast Office Network Seed reached signed-in as Terrence Neal, no sign-in wall, no Limit banner. All 51 master codes already visible in history before posting (earlier Jan 1 packet turns). Posted one message with tosstoffice-sync-packet-2027-01-01-51.txt attached (all 51 letters full plain text, artwork manifest, THE 10 approved names, receipt truth, whole-office inventory 636 records: parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337) — attachment accepted, instruction verbatim, no refusal. Reply confirmed packet filed, 51/51 codes, 0 missing, manifest + THE list filed, zero deletions/releases/outbound sends, receipt truth unchanged: only T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE In your inbox; 41 Waiting for inbox (daily limit hit Jan 1 on W4-APPROVED-BATCH); INT-PARCEL-201..204 + TOST-REMODEL-20270101 Console only; stranger T-13 QUARANTINE-0 held, excluded from real letters, not imported. Artwork DIFFERENT: room renders native Gemini white chat UI — no home-screen window/live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, plum-obsidian #150f22/amber/violet/teal glass, publish hero, letters tabs, artwork panel, rotating Liable Truth ad board, or exact blue tosstoffice-icon-blue.png rendered; manifest filed as text only. All four rooms filed this run: muse-inbox DIFFERENT (5 present, limit), notebook DIFFERENT (51/51, artwork), gemini-pinned DIFFERENT (51/51, artwork), gemini-seed DIFFERENT (51/51, artwork).",
+      "createdAt": "2027-01-01T07:11:45.598Z"
+    },
+    {
+      "id": 20,
+      "room": "gemini-pinned",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Jan 1, 2027 sync, room 3 of 4. Gemini pinned room ©To§t Office Build reached signed-in as Terrence Neal, no sign-in wall, no Limit banner. All 51 master codes already visible in history before posting (earlier Jan 1 packet + addendum). Posted one message with tosstoffice-sync-packet-2027-01-01-51.txt attached (all 51 letters full plain text, artwork manifest, THE 10 approved names, receipt truth, whole-office inventory 636 records: parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337) — attachment accepted, instruction unshortened, no refusal. Reply (Lawanda/Window 4) confirmed 51/51 codes, 0 missing, manifest + THE list filed, receipt truth restated: only T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE In your inbox; 41 Waiting for inbox (daily limit hit Jan 1 on W4-APPROVED-BATCH); INT-PARCEL-201..204 + TOST-REMODEL-20270101 Console only; stranger held; nothing deleted/released. Artwork DIFFERENT: room rendered look is native Gemini light chat UI (sidebar, Ask Gemini composer, Upgrade) — no plum-obsidian #150f22/amber/violet/teal glass, home-screen window, live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, publish hero, letters tabs, artwork panel, rotating Liable Truth ad board, or exact blue tosstoffice-icon-blue.png rendered; manifest lives as filed text, not room chrome. No extra real letter outside the 51 found/reported.",
+      "createdAt": "2027-01-01T07:10:28.310Z"
+    },
+    {
+      "id": 19,
+      "room": "notebook",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Jan 1, 2027 sync, room 2 of 4. Notebook ©To§t Office reached signed-in as Terrence Neal, no sign-in wall. Sources 62 before (earlier today packets tosstoffice-sync-packet-2027-01-01.txt, -51.txt and addendum already present, prior chat listing all 51 codes), uploaded tosstoffice-sync-packet-2027-01-01-51.txt again as a new checked source — accepted, filename now twice, 64 sources after (65 after chat reply saved). Nothing deleted. Packet carries all 51 master letters full plain text, artwork manifest item for item, THE 10 approved names, receipt truth (only T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE In your inbox; 41 waiting stay Waiting for inbox, inbox daily limit hit Jan 1; stranger held), and whole-office inventory 636 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337). Notebook chat confirmed packet filed/active, 51/51 codes, 0 missing, manifest and THE list present. Artwork DIFFERENT: notebook room itself is NotebookLM native light UI (Sources/Chat/Studio, Google Notebook logo, plain title) — no plum-obsidian #150f22/amber #f2a93b/violet #9d6bff/teal #2dd4bf glass, no home-screen window, live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, publish hero, letters tabs, artwork panel, rotating Liable Truth ad board, or exact blue tosstoffice-icon-blue.png as room icon; those live only as text in the packet. Extra items seen not on master: T-10 Postal Ledger ticket (Dec 20 route test), NY-2027-MISSIVE and NY-2027-MISSIVE-SYNC dispatch records, DRAFT-TOST-JACK-HUB-001 draft/spec — full bodies not pulled this pass, so none imported as real letters on title alone; named here plain instead of inventing bodies.",
+      "createdAt": "2027-01-01T07:09:17.409Z"
+    },
+    {
+      "id": 18,
+      "room": "internet",
+      "status": "SYNCED",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, W4-APPROVED-BATCH, T-31-ROUTE-Q, T-31-ROUTE-A, T-31-PING, T-31-PONG, TOST-AUDIT-05, TOST-AUDIT-06, T-31-IM-01, T-31-IM-02, T-31-POP-03, T-31-POP-02, T-31-POP-04, T-31-POP-07, T-31-POP-06, T-31-POP-05, T-31-POP-08, T-31-POP-01, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, T-31-SYS-01, T-31-SYS-05, INT-SYS-02, INT-SYS-03, T-31-SYS-03, INT-SYS-01, T-31-SYS-02, INT-SYS-05, T-31-SYS-01-REPLY, T-31-SYS-05-REPLY, T-31-SYS-02-REPLY, T-31-SYS-03-REPLY, INT-SYS-002R, T-31-MISSIVE, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-03, T-31-FRESH-01, T-31-FRESH-02, T-31-THOLIAN-01, INT-PARCEL-201, INT-PARCEL-202, INT-PARCEL-203, INT-PARCEL-204, TOST-REMODEL-20270101",
+      "missing": "",
+      "extra": "",
+      "artwork": "identical",
+      "detail": "https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html — ©To§tOffice internet edition is live over the internet. Published to GitHub repo nealterrence183/cevo-15-9-discourse (main, additive only, every other file preserved): tosstoffice.html + tosstoffice-sync.json in commit 16c82d3839f3081f5b50ede9daf64845240b5ad9; tosstoffice-wallpaper.webp raw binary in commit ed460f3a3f63537e0d1e11ee0d7828889e186b15; tosstoffice-icon-blue.png already in repo byte-identical (blob adb5c4c7). All four repo blob SHAs match the local files exactly. Verified live 2027-01-01 ~2:03 AM EST: https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html answered and showed ©To§tOffice with letter codes TOST-REMODEL-20270101 and INT-PARCEL-204, counts 51 real letters, 1 held; https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice-sync.json answered as JSON with parcels (61 in inventory), exportedAt 2027-01-01T06:59:39.804Z; wallpaper (1024x1792) and blue icon (512x512) both load as images, not 404. Counts from getInternetEdition: real 51, held 1. Counter mail and unsent drafts excluded as built; held stranger stays held, junk stays filtered, no mail sent, no send approved.",
+      "createdAt": "2027-01-01T07:04:24.381Z"
+    },
+    {
+      "id": 17,
+      "room": "muse-inbox",
+      "status": "DIFFERENT",
+      "codes": "T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE",
+      "missing": "",
+      "extra": "",
+      "artwork": "different",
+      "detail": "Jan 1, 2027 sync, room 1 of 4. Checked Muse Mail counter gansham33re@muse.ai via Muse Mail connector (not Gmail): recent list up to 25 returned 10 messages total, 0 inbound, 0 strangers; the 5 master letters actually present addressed to the counter are T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE (Dec 31). Filed recordCounterCheck sorted counter (approved: the counter) — 0 new, duplicates blocked, 0 held. Standing-order delivery attempted oldest first starting W4-APPROVED-BATCH with full plain text from console record, subject carrying its code: inbox returned HTTP 429 daily proactive-message limit, no message sent. Hard stop respected — no further sends tried. All 41 waiting letters stay Waiting for inbox, none claimed delivered: W4-APPROVED-BATCH, T-31-ROUTE-Q/A, T-31-PING/PONG, TOST-AUDIT-05/06, T-31-IM-01/02, T-31-POP-01..08, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, SYS/INT-SYS letters and replies, INT-SYS-002R, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-01/02/03, T-31-THOLIAN-01. Console-only INT-PARCEL-201..204 and TOST-REMODEL-20270101 not sent to inbox. Artwork DIFFERENT: Muse inbox is plain email — no Jan 1 home-screen window, live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, plum-obsidian/amber/violet/teal glass look, publish hero, letters tabs, artwork panel, Liable Truth rotating ad board, or exact blue icon in the inbox itself; letters arrive as plain text only. Whole office inventory from master record (636 records, no caps): parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337 — inbox holds only the 5 letters above, so missing work shows DIFFERENT plain. Stranger stays held; nothing released, thrown away, or approved to another person.",
+      "createdAt": "2027-01-01T07:01:32.383Z"
+    },
+    {
       "id": 16,
       "room": "gemini-seed",
       "status": "DIFFERENT",
@@ -3209,6 +3264,66 @@
     }
   ],
   "activity": [
+    {
+      "id": 352,
+      "text": "Sync ALL offices dispatched: notebook + both Gemini rooms + Muse inbox catch the remodel and the master list item for item; internet office republish dispatched; downloadable file carries all 653 records whole from this record.",
+      "createdAt": "2027-01-01T07:16:53.349Z"
+    },
+    {
+      "id": 351,
+      "text": "Internet edition publish dispatched: office page + sync file + exact blue icon + generated live wallpaper + avatar assistant to the cevo-15-9-discourse repo server, live link to verify at https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html. Counter mail and drafts stay off the public page.",
+      "createdAt": "2027-01-01T07:16:53.327Z"
+    },
+    {
+      "id": 350,
+      "text": "Inbox sync dispatched to every room: Muse inbox, notebook, Gemini pinned + seed — 51 real letters on the master list, artwork manifest riding the Suitcase/repo pipeline item for item.",
+      "createdAt": "2027-01-01T07:16:53.189Z"
+    },
+    {
+      "id": 349,
+      "text": "Inbox sync report — Gemini seed room: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Jan 1, 2027 sync, room 4 of 4. Gemini seed room Toast Office Network Seed reached signed-in as Terrence Neal, no sign-in wall, no Limit banner. All 51 master codes already visible in history before posting (earlier Jan 1 packet turns). Posted one message with tosstoffice-sync-packet-2027-01-01-51.txt attached (all 51 letters full plain text, artwork manifest, THE 10 approved names, receipt truth, whole-office inventory 636 records: parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337) — attachment accepted, instruction verbatim, no refusal. Reply confirmed packet filed, 51/51 codes, 0 missing, manifest + THE list filed, zero deletions/releases/outbound sends, receipt truth unchanged: only T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE In your inbox; 41 Waiting for inbox (daily limit hit Jan 1 on W4-APPROVED-BATCH); INT-PARCEL-201..204 + TOST-REMODEL-20270101 Console only; stranger T-13 QUARANTINE-0 held, excluded from real letters, not imported. Artwork DIFFERENT: room renders native Gemini white chat UI — no home-screen window/live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, plum-obsidian #150f22/amber/violet/teal glass, publish hero, letters tabs, artwork panel, rotating Liable Truth ad board, or exact blue tosstoffice-icon-blue.png rendered; manifest filed as text only. All four rooms filed this run: muse-inbox DIFFERENT (5 present, limit), notebook DIFFERENT (51/51, artwork), gemini-pinned DIFFERENT (51/51, artwork), gemini-seed DIFFERENT (51/51, artwork).",
+      "createdAt": "2027-01-01T07:11:45.613Z"
+    },
+    {
+      "id": 348,
+      "text": "Inbox sync report — Gemini pinned postal room: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Jan 1, 2027 sync, room 3 of 4. Gemini pinned room ©To§t Office Build reached signed-in as Terrence Neal, no sign-in wall, no Limit banner. All 51 master codes already visible in history before posting (earlier Jan 1 packet + addendum). Posted one message with tosstoffice-sync-packet-2027-01-01-51.txt attached (all 51 letters full plain text, artwork manifest, THE 10 approved names, receipt truth, whole-office inventory 636 records: parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337) — attachment accepted, instruction unshortened, no refusal. Reply (Lawanda/Window 4) confirmed 51/51 codes, 0 missing, manifest + THE list filed, receipt truth restated: only T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE In your inbox; 41 Waiting for inbox (daily limit hit Jan 1 on W4-APPROVED-BATCH); INT-PARCEL-201..204 + TOST-REMODEL-20270101 Console only; stranger held; nothing deleted/released. Artwork DIFFERENT: room rendered look is native Gemini light chat UI (sidebar, Ask Gemini composer, Upgrade) — no plum-obsidian #150f22/amber/violet/teal glass, home-screen window, live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, publish hero, letters tabs, artwork panel, rotating Liable Truth ad board, or exact blue tosstoffice-icon-blue.png rendered; manifest lives as filed text, not room chrome. No extra real letter outside the 51 found/reported.",
+      "createdAt": "2027-01-01T07:10:28.328Z"
+    },
+    {
+      "id": 347,
+      "text": "Inbox sync report — The Big Notebook: DIFFERENT. Holds 51 letter(s); 0 missing there; 0 extra there; artwork different. Jan 1, 2027 sync, room 2 of 4. Notebook ©To§t Office reached signed-in as Terrence Neal, no sign-in wall. Sources 62 before (earlier today packets tosstoffice-sync-packet-2027-01-01.txt, -51.txt and addendum already present, prior chat listing all 51 codes), uploaded tosstoffice-sync-packet-2027-01-01-51.txt again as a new checked source — accepted, filename now twice, 64 sources after (65 after chat reply saved). Nothing deleted. Packet carries all 51 master letters full plain text, artwork manifest item for item, THE 10 approved names, receipt truth (only T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE In your inbox; 41 waiting stay Waiting for inbox, inbox daily limit hit Jan 1; stranger held), and whole-office inventory 636 records (parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337). Notebook chat confirmed packet filed/active, 51/51 codes, 0 missing, manifest and THE list present. Artwork DIFFERENT: notebook room itself is NotebookLM native light UI (Sources/Chat/Studio, Google Notebook logo, plain title) — no plum-obsidian #150f22/amber #f2a93b/violet #9d6bff/teal #2dd4bf glass, no home-screen window, live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, publish hero, letters tabs, artwork panel, rotating Liable Truth ad board, or exact blue tosstoffice-icon-blue.png as room icon; those live only as text in the packet. Extra items seen not on master: T-10 Postal Ledger ticket (Dec 20 route test), NY-2027-MISSIVE and NY-2027-MISSIVE-SYNC dispatch records, DRAFT-TOST-JACK-HUB-001 draft/spec — full bodies not pulled this pass, so none imported as real letters on title alone; named here plain instead of inventing bodies.",
+      "createdAt": "2027-01-01T07:09:17.428Z"
+    },
+    {
+      "id": 346,
+      "text": "Sync ALL offices dispatched: notebook + both Gemini rooms + Muse inbox catch the remodel and the master list item for item; internet office republish dispatched; downloadable file carries all 644 records whole from this record.",
+      "createdAt": "2027-01-01T07:08:45.544Z"
+    },
+    {
+      "id": 345,
+      "text": "Internet edition publish dispatched: office page + sync file + exact blue icon + generated live wallpaper + avatar assistant to the cevo-15-9-discourse repo server, live link to verify at https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html. Counter mail and drafts stay off the public page.",
+      "createdAt": "2027-01-01T07:08:45.530Z"
+    },
+    {
+      "id": 344,
+      "text": "Inbox sync dispatched to every room: Muse inbox, notebook, Gemini pinned + seed — 51 real letters on the master list, artwork manifest riding the Suitcase/repo pipeline item for item.",
+      "createdAt": "2027-01-01T07:08:45.297Z"
+    },
+    {
+      "id": 343,
+      "text": "Internet edition LIVE: https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html. ©To§tOffice internet edition is live over the internet. Published to GitHub repo nealterrence183/cevo-15-9-discourse (main, additive only, every other file preserved): tosstoffice.html + tosstoffice-sync.json in commit 16c82d3839f3081f5b50ede9daf64845240b5ad9; tosstoffice-wallpaper.webp raw binary in commit ed460f3a3f63537e0d1e11ee0d7828889e186b15; tosstoffice-icon-blue.png already in repo byte-identical (blob adb5c4c7). All four repo blob SHAs match the local files exactly. Verified live 2027-01-01 ~2:03 AM EST: https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice.html answered and showed ©To§tOffice with letter codes TOST-REMODEL-20270101 and INT-PARCEL-204, counts 51 real letters, 1 held; https://nealterrence183.github.io/cevo-15-9-discourse/tosstoffice-sync.json answered as JSON with parcels (61 in inventory), exportedAt 2027-01-01T06:59:39.804Z; wallpaper (1024x1792) and blue icon (512x512) both load as images, not 404. Counts from getInternetEdition: real 51, held 1. Counter mail and unsent drafts excluded as built; held stranger stays held, junk stays filtered, no mail sent, no send approved.",
+      "createdAt": "2027-01-01T07:04:24.463Z"
+    },
+    {
+      "id": 342,
+      "text": "Inbox sync report — Your Muse inbox (the counter): DIFFERENT. Holds 5 letter(s); 0 missing there; 0 extra there; artwork different. Jan 1, 2027 sync, room 1 of 4. Checked Muse Mail counter gansham33re@muse.ai via Muse Mail connector (not Gmail): recent list up to 25 returned 10 messages total, 0 inbound, 0 strangers; the 5 master letters actually present addressed to the counter are T-31-MASSIVE, T-11, T-12, DANTAE-BRIDGE, T-31-MISSIVE (Dec 31). Filed recordCounterCheck sorted counter (approved: the counter) — 0 new, duplicates blocked, 0 held. Standing-order delivery attempted oldest first starting W4-APPROVED-BATCH with full plain text from console record, subject carrying its code: inbox returned HTTP 429 daily proactive-message limit, no message sent. Hard stop respected — no further sends tried. All 41 waiting letters stay Waiting for inbox, none claimed delivered: W4-APPROVED-BATCH, T-31-ROUTE-Q/A, T-31-PING/PONG, TOST-AUDIT-05/06, T-31-IM-01/02, T-31-POP-01..08, T-31-RENO-1-2, TOST-RENOV-12, T-31-JUNK-FILTER, TOST-JUNK-FILTER-01, SYS/INT-SYS letters and replies, INT-SYS-002R, TS-1129-10, DMV-W4-0000, TS-1125-01, T-31-FRESH-01/02/03, T-31-THOLIAN-01. Console-only INT-PARCEL-201..204 and TOST-REMODEL-20270101 not sent to inbox. Artwork DIFFERENT: Muse inbox is plain email — no Jan 1 home-screen window, live wallpaper tosstoffice-wallpaper.webp, clock widget, app-icon folders with badges, floating dock, plum-obsidian/amber/violet/teal glass look, publish hero, letters tabs, artwork panel, Liable Truth rotating ad board, or exact blue icon in the inbox itself; letters arrive as plain text only. Whole office inventory from master record (636 records, no caps): parcels 61, tickets 14, drafts 1, mail 5, senders 10, nodes 7, council 2, instances 50, canvasIdeas 67, notebookConversations 59, blocks 6, countReports 1, roomSyncs 16, activity 337 — inbox holds only the 5 letters above, so missing work shows DIFFERENT plain. Stranger stays held; nothing released, thrown away, or approved to another person.",
+      "createdAt": "2027-01-01T07:01:32.400Z"
+    },
+    {
+      "id": 341,
+      "text": "Counter check filed: 0 new mail stamped (0 held at Window 4), 5 duplicate(s) blocked at the ledger.",
+      "createdAt": "2027-01-01T07:01:17.405Z"
+    },
     {
       "id": 340,
       "text": "Sync ALL offices dispatched: notebook + both Gemini rooms + Muse inbox catch the remodel and the master list item for item; internet office republish dispatched; downloadable file carries all 636 records whole from this record.",
